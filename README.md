@@ -26,7 +26,7 @@ strings and can be replaced.
 Ready-to-run builds are on the [Releases page](https://github.com/Harlock123/AVAGard/releases/tag/latest):
 **Latest build (main)** is rebuilt on every push to `main`. Each one is a single self-contained
 program, so there's no .NET to install. Download the archive for your platform, extract it and run
-`AVAGard` (`AVAGard.exe` on Windows).
+it as below.
 
 | Platform | Archive |
 |---|---|
@@ -34,8 +34,18 @@ program, so there's no .NET to install. Download the archive for your platform, 
 | macOS | `AVAGard-osx-arm64.tar.gz` (Apple silicon), `AVAGard-osx-x64.tar.gz` (Intel) |
 | Linux | `AVAGard-linux-x64.tar.gz`, `AVAGard-linux-arm64.tar.gz`, `AVAGard-linux-arm.tar.gz` |
 
-The macOS build isn't signed, so the first launch is blocked: run
-`xattr -d com.apple.quarantine AVAGard` once, or allow it under System Settings → Privacy & Security.
+- **Windows**: unzip and run `AVAGard.exe`.
+- **macOS**: untar and open `AVAGard.app`. It isn't signed with an Apple developer ID, so the first time macOS
+  won't open it: choose **Done**, then open **System Settings › Privacy & Security**, scroll down to the note about
+  AVAGard and click **Open Anyway**. If macOS says instead that the app "is damaged and can't be opened", clear the
+  download mark once in Terminal, in the folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVAGard.app
+  ```
+- **Linux**: untar and run `./AVAGard`. To put it in the app launcher with its icon, run
+  `./AVAGard install-desktop` once (`uninstall-desktop` takes it out; after moving the game, install again).
+
+Run with `--no-audio` for silence; `AVAGard --version` prints the version and exits.
 
 ## Licence
 

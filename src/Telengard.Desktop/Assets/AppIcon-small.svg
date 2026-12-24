@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <!-- AVAGard, for 16 to 24 px: the archway, the dark doorway, two steps and the torch flame. -->
+  <rect x="0" y="0" width="24" height="24" rx="5" fill="#231c35" shape-rendering="geometricPrecision"/>
+  <path d="M4 22 V11 Q4 3 12 3 Q20 3 20 11 V22 H16 V12 Q16 8 12 8 Q8 8 8 12 V22 Z" fill="#a39cb2" shape-rendering="geometricPrecision"/>
+  <path d="M8 22 V12 Q8 8 12 8 Q16 8 16 12 V22 Z" fill="#07050c" shape-rendering="geometricPrecision"/>
+  <rect x="8" y="19" width="8" height="3" fill="#d9a54e"/>
+  <rect x="9" y="16" width="6" height="2" fill="#8f6a33"/>
+  <rect x="17" y="13" width="2" height="4" fill="#6b4524"/>
+  <rect x="17" y="9" width="2" height="4" fill="#ff8a1f"/>
+  <rect x="17" y="11" width="2" height="1" fill="#ffe08a"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- AVAGard: a torch-lit stone archway with stairs going down into the dark (original art). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2340"/>
+      <stop offset="1" stop-color="#120e1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#ffcf6a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffcf6a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a93a8"/>
+      <stop offset="1" stop-color="#5f5870"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#bg)"/>
+  <circle cx="256" cy="290" r="230" fill="url(#glow)"/>
+  <!-- the arch: stone blocks round a dark doorway -->
+  <path d="M96 456 V236 A160 160 0 0 1 416 236 V456 H340 V246 A84 84 0 0 0 172 246 V456 Z" fill="url(#stone)" stroke="#2a2236" stroke-width="10" stroke-linejoin="round"/>
+  <g stroke="#2a2236" stroke-width="8" stroke-linecap="round">
+    <line x1="96" y1="320" x2="172" y2="320"/>
+    <line x1="96" y1="394" x2="172" y2="394"/>
+    <line x1="340" y1="320" x2="416" y2="320"/>
+    <line x1="340" y1="394" x2="416" y2="394"/>
+    <line x1="110" y1="182" x2="182" y2="206"/>
+    <line x1="402" y1="182" x2="330" y2="206"/>
+    <line x1="196" y1="92" x2="216" y2="166"/>
+    <line x1="316" y1="92" x2="296" y2="166"/>
+  </g>
+  <!-- the doorway and the stairs down -->
+  <path d="M172 456 V246 A84 84 0 0 1 340 246 V456 Z" fill="#07050c"/>
+  <g fill="#c99a4a">
+    <rect x="172" y="420" width="168" height="36"/>
+  </g>
+  <g fill="#8f6a33">
+    <rect x="190" y="380" width="132" height="26"/>
+  </g>
+  <g fill="#5a4222">
+    <rect x="206" y="346" width="100" height="20"/>
+  </g>
+  <g fill="#36281a">
+    <rect x="220" y="318" width="72" height="14"/>
+  </g>
+  <!-- torch on the right pillar -->
+  <rect x="368" y="270" width="20" height="74" rx="6" fill="#6b4524" stroke="#2a2236" stroke-width="6"/>
+  <path d="M378 176 C404 210 410 232 398 256 C392 268 364 268 358 256 C348 236 356 214 378 176 Z" fill="#ff8a1f"/>
+  <path d="M378 206 C392 226 394 240 388 254 C384 262 372 262 368 254 C362 242 366 228 378 206 Z" fill="#ffe08a"/>
+</svg>
